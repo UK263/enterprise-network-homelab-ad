@@ -4,6 +4,8 @@
 
 Ich habe auf Proxmox VE ein kleines, segmentiertes Firmennetz aufgebaut: Active Directory, Gruppenrichtlinien und ein Linux-Fileserver in der Domäne. Privat, zum Lernen. OPNsense, Windows Server 2022 und Ubuntu Server gehören dazu.
 
+Das ist ein Portfolio-Projekt. Das Homelab habe ich selbst umgesetzt, ohne KI-Unterstützung.
+
 Der Schwerpunkt liegt auf klassischer IT-Systemadministration, als Ergänzung zu meinen ersten beiden Portfolio-Projekten (Docker/RAG und n8n-Automatisierung). Die waren eher Linux- bzw. API-lastig.
 
 Dazu gehört:
