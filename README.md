@@ -118,3 +118,5 @@ Zabbix-Monitoring (self-hosted auf separatem Host via UTM) zur zentralen Überwa
 ---
 
 *Aus Datenschutzgründen wurden Domain-Passwörter, Administrator-Zugangsdaten und private Netzwerk-Details aus allen Screenshots entfernt bzw. unkenntlich gemacht.*
+
+Eine GitHub Action prüft relative Links und Bildpfade in den Markdown-Dateien.
